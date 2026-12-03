@@ -1,0 +1,44 @@
+
+import java.util.PriorityQueue;
+import java.util.HashSet;
+
+class SmallestInfiniteSet {
+
+    private int current;
+    private PriorityQueue<Integer> minHeap;
+    private HashSet<Integer> addedBack;
+
+    public SmallestInfiniteSet() {
+        current = 1;
+        minHeap = new PriorityQueue<>();
+        addedBack = new HashSet<>();
+    }
+
+    public int popSmallest() {
+
+        
+        if (!minHeap.isEmpty()) {
+            int smallest = minHeap.poll();
+            addedBack.remove(smallest);
+            return smallest;
+        }
+
+        return current++;
+    }
+
+    public void addBack(int num) {
+
+       
+        if (num < current && addedBack.add(num)) {
+            minHeap.offer(num);
+        }
+    }
+}
+
+
+/**
+ * Your SmallestInfiniteSet object will be instantiated and called as such:
+ * SmallestInfiniteSet obj = new SmallestInfiniteSet();
+ * int param_1 = obj.popSmallest();
+ * obj.addBack(num);
+ */
