@@ -50,6 +50,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/HariPrasad-728/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/HariPrasad-728/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/HariPrasad-728/Leetcode/tree/master/0020-valid-parentheses) |
 | [0151-reverse-words-in-a-string](https://github.com/HariPrasad-728/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/HariPrasad-728/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/HariPrasad-728/Leetcode/tree/master/0392-is-subsequence) |
@@ -150,6 +151,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/HariPrasad-728/Leetcode/tree/master/0020-valid-parentheses) |
 | [0394-decode-string](https://github.com/HariPrasad-728/Leetcode/tree/master/0394-decode-string) |
 | [0735-asteroid-collision](https://github.com/HariPrasad-728/Leetcode/tree/master/0735-asteroid-collision) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/HariPrasad-728/Leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -286,4 +288,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/HariPrasad-728/Leetcode/tree/master/0014-longest-common-prefix) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/HariPrasad-728/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
