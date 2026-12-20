@@ -48,6 +48,7 @@
 | [0007-reverse-integer](https://github.com/HariPrasad-728/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/HariPrasad-728/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/HariPrasad-728/Leetcode/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/HariPrasad-728/Leetcode/tree/master/0029-divide-two-integers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/HariPrasad-728/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 ## String
 |  |
@@ -302,4 +303,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/HariPrasad-728/Leetcode/tree/master/0020-valid-parentheses) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0029-divide-two-integers](https://github.com/HariPrasad-728/Leetcode/tree/master/0029-divide-two-integers) |
 <!---LeetCode Topics End-->
