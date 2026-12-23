@@ -11,6 +11,7 @@
 | [0016-3sum-closest](https://github.com/HariPrasad-728/Leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/HariPrasad-728/Leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HariPrasad-728/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/HariPrasad-728/Leetcode/tree/master/0027-remove-element) |
 | [0162-find-peak-element](https://github.com/HariPrasad-728/Leetcode/tree/master/0162-find-peak-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/HariPrasad-728/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/HariPrasad-728/Leetcode/tree/master/0238-product-of-array-except-self) |
@@ -81,6 +82,7 @@
 | [0018-4sum](https://github.com/HariPrasad-728/Leetcode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/HariPrasad-728/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HariPrasad-728/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/HariPrasad-728/Leetcode/tree/master/0027-remove-element) |
 | [0151-reverse-words-in-a-string](https://github.com/HariPrasad-728/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/HariPrasad-728/Leetcode/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/HariPrasad-728/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
