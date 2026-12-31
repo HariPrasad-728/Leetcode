@@ -54,6 +54,7 @@
 | [0012-integer-to-roman](https://github.com/HariPrasad-728/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/HariPrasad-728/Leetcode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/HariPrasad-728/Leetcode/tree/master/0029-divide-two-integers) |
+| [0043-multiply-strings](https://github.com/HariPrasad-728/Leetcode/tree/master/0043-multiply-strings) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/HariPrasad-728/Leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
 ## String
 |  |
@@ -62,6 +63,7 @@
 | [0013-roman-to-integer](https://github.com/HariPrasad-728/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/HariPrasad-728/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/HariPrasad-728/Leetcode/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/HariPrasad-728/Leetcode/tree/master/0043-multiply-strings) |
 | [0058-length-of-last-word](https://github.com/HariPrasad-728/Leetcode/tree/master/0058-length-of-last-word) |
 | [0151-reverse-words-in-a-string](https://github.com/HariPrasad-728/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/HariPrasad-728/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
@@ -163,6 +165,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/HariPrasad-728/Leetcode/tree/master/0043-multiply-strings) |
 | [0735-asteroid-collision](https://github.com/HariPrasad-728/Leetcode/tree/master/0735-asteroid-collision) |
 | [2352-equal-row-and-column-pairs](https://github.com/HariPrasad-728/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2390-removing-stars-from-a-string](https://github.com/HariPrasad-728/Leetcode/tree/master/2390-removing-stars-from-a-string) |
